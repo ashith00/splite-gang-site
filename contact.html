@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Contact · Split Gang</title>
+    <meta name="description" content="Get in touch with Split Gang: email us or message us on Instagram for help, bug reports, ideas and account requests." />
+    <link rel="canonical" href="https://split-gang.theashish.in/contact.html" />
+    <meta name="theme-color" content="#07070f" />
+    <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #07070f;
+        --card: rgba(255, 255, 255, 0.045);
+        --card-2: rgba(255, 255, 255, 0.07);
+        --line: rgba(255, 255, 255, 0.1);
+        --text: #f5f5fc;
+        --muted: #a5a6c4;
+        --violet: #7a5cff;
+        --violet-2: #4527e0;
+        --mint: #34e0b0;
+        --pink: #ff5cc8;
+        --amber: #ffb547;
+        --display: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
+        --body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--ink);
+        color: var(--text);
+        font-family: var(--body);
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: var(--mint);
+        text-underline-offset: 3px;
+      }
+      svg.i {
+        width: 20px;
+        height: 20px;
+        flex: none;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .wrap {
+        width: min(100% - 40px, 780px);
+        margin-inline: auto;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding: 18px 0;
+      }
+      header .wrap,
+      footer .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--text);
+        text-decoration: none;
+        font-family: var(--display);
+        font-weight: 800;
+        font-size: 20px;
+      }
+      .back {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 15px;
+      }
+      .back:hover {
+        color: var(--text);
+      }
+      main {
+        padding: 56px 0 72px;
+      }
+      h1 {
+        font-family: var(--display);
+        font-size: clamp(36px, 7vw, 56px);
+        line-height: 1.05;
+        margin: 0 0 12px;
+        letter-spacing: -0.02em;
+      }
+      .lead {
+        color: #d6d7ea;
+        font-size: 18px;
+        margin: 0 0 36px;
+        max-width: 600px;
+      }
+      h2 {
+        font-family: var(--display);
+        font-size: 26px;
+        line-height: 1.2;
+        margin: 56px 0 8px;
+        scroll-margin-top: 24px;
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 20px;
+      }
+      p,
+      li {
+        color: #d6d7ea;
+      }
+
+      /* Ways to reach us */
+      .channels {
+        display: grid;
+        grid-template-columns: 1.35fr 1fr;
+        gap: 16px;
+      }
+      .channel {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 26px;
+        border-radius: 24px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        overflow: hidden;
+      }
+      .channel.email {
+        background: linear-gradient(160deg, rgba(122, 92, 255, 0.24), rgba(52, 224, 176, 0.08)), var(--card);
+        border-color: rgba(122, 92, 255, 0.35);
+      }
+      .badge {
+        display: grid;
+        place-items: center;
+        width: 46px;
+        height: 46px;
+        border-radius: 14px;
+        margin-bottom: 10px;
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--text);
+      }
+      .email .badge {
+        background: var(--violet);
+      }
+      .insta .badge {
+        background: linear-gradient(135deg, #ffb547, #ff5cc8 55%, #7a5cff);
+      }
+      .label {
+        color: var(--muted);
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+      .handle {
+        font-family: var(--display);
+        font-weight: 700;
+        font-size: clamp(22px, 4.2vw, 28px);
+        line-height: 1.2;
+        color: var(--text);
+        word-break: break-word;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 15px;
+        margin: 0 0 18px;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: auto;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        height: 46px;
+        padding: 0 20px;
+        border-radius: 999px;
+        border: 1px solid transparent;
+        font: 650 15px/1 var(--body);
+        color: #fff;
+        text-decoration: none;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: transform 0.25s var(--ease), background 0.2s, box-shadow 0.25s;
+      }
+      .btn svg.i {
+        width: 18px;
+        height: 18px;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, var(--violet), var(--violet-2));
+        box-shadow: 0 10px 30px -10px rgba(122, 92, 255, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      }
+      .btn-ghost {
+        background: var(--card-2);
+        border-color: var(--line);
+      }
+      .btn-ghost:hover {
+        background: rgba(255, 255, 255, 0.12);
+      }
+      .btn.copied {
+        color: #04241b;
+        background: var(--mint);
+        border-color: var(--mint);
+      }
+
+      /* Topics */
+      .topics {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .topic {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        padding: 18px;
+        border-radius: 18px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        color: var(--text);
+        text-decoration: none;
+        transition: transform 0.25s var(--ease), border-color 0.2s, background 0.2s;
+      }
+      .topic:hover {
+        transform: translateY(-2px);
+        border-color: rgba(52, 224, 176, 0.45);
+        background: rgba(52, 224, 176, 0.06);
+      }
+      .topic .ico {
+        display: grid;
+        place-items: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        flex: none;
+        background: rgba(255, 255, 255, 0.07);
+        color: var(--mint);
+      }
+      .topic:nth-child(4n + 2) .ico {
+        color: var(--violet);
+      }
+      .topic:nth-child(4n + 3) .ico {
+        color: var(--amber);
+      }
+      .topic:nth-child(4n + 4) .ico {
+        color: var(--pink);
+      }
+      .topic strong {
+        display: block;
+        font-size: 16px;
+        line-height: 1.35;
+      }
+      .topic span {
+        display: block;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.5;
+        margin-top: 2px;
+      }
+      .topic .go {
+        margin-left: auto;
+        color: var(--muted);
+        width: 18px;
+        height: 18px;
+        margin-top: 2px;
+      }
+      .topic:hover .go {
+        color: var(--mint);
+      }
+
+      /* Reply times */
+      .times {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+      }
+      .time {
+        padding: 20px;
+        border-radius: 18px;
+        background: var(--card);
+        border: 1px solid var(--line);
+      }
+      .time b {
+        display: block;
+        font-family: var(--display);
+        font-size: 34px;
+        line-height: 1.1;
+        background: linear-gradient(100deg, var(--mint), var(--violet));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      .time span {
+        display: block;
+        color: var(--muted);
+        font-size: 14.5px;
+        line-height: 1.5;
+        margin-top: 6px;
+      }
+
+      /* Before you write */
+      .tips {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 10px;
+      }
+      .tips li {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        padding: 14px 16px;
+        border-radius: 14px;
+        background: var(--card);
+        border: 1px solid var(--line);
+      }
+      .tips li svg.i {
+        color: var(--mint);
+        margin-top: 3px;
+      }
+      .safety {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        margin-top: 28px;
+        padding: 18px 20px;
+        border-radius: 18px;
+        background: rgba(255, 181, 71, 0.08);
+        border: 1px solid rgba(255, 181, 71, 0.3);
+      }
+      .safety svg.i {
+        color: var(--amber);
+        margin-top: 3px;
+      }
+      .safety p {
+        margin: 0;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 32px 0 48px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      footer nav {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+      footer nav a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      footer nav a:hover,
+      footer nav a[aria-current='page'] {
+        color: var(--text);
+      }
+
+      @media (max-width: 680px) {
+        .channels,
+        .topics {
+          grid-template-columns: 1fr;
+        }
+        .times {
+          grid-template-columns: 1fr;
+        }
+        .time {
+          display: flex;
+          align-items: baseline;
+          gap: 14px;
+        }
+        .time b {
+          flex: none;
+          min-width: 118px;
+          font-size: 26px;
+          white-space: nowrap;
+        }
+        .time span {
+          margin-top: 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .btn,
+        .topic {
+          transition: none;
+        }
+        .btn:hover,
+        .topic:hover {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+      <symbol id="i-insta" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><path d="M17.5 6.5h.01" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol>
+      <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></symbol>
+      <symbol id="i-bug" viewBox="0 0 24 24"><path d="m8 2 1.88 1.88" /><path d="M14.12 3.88 16 2" /><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1" /><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6" /><path d="M12 20v-9" /><path d="M6.53 9C4.6 8.8 3 7.1 3 5" /><path d="M6 13H2" /><path d="M3 21c0-2.1 1.7-3.9 3.8-4" /><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4" /><path d="M22 13h-4" /><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4" /></symbol>
+      <symbol id="i-idea" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18" /><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" /><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" /></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></symbol>
+      <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" /><path d="M4 22v-7" /></symbol>
+      <symbol id="i-brief" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" /></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></symbol>
+    </svg>
+
+    <header>
+      <div class="wrap">
+        <a class="brand" href="./"><img src="logo.svg" alt="" width="32" height="32" /><span>Split Gang</span></a>
+        <a class="back" href="./">← Back to home</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <h1>Contact us</h1>
+      <p class="lead">
+        Stuck on something, found a bug or have an idea that would make splitting easier? Drop us a line. We read every
+        message.
+      </p>
+
+      <div class="channels">
+        <div class="channel email">
+          <div class="badge"><svg class="i"><use href="#i-mail" /></svg></div>
+          <div class="label">Email</div>
+          <div class="handle" id="email">contact@theashish.in</div>
+          <p class="note">Best for help, bug reports and anything about your account.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:contact@theashish.in?subject=Split%20Gang"
+              ><svg class="i"><use href="#i-mail" /></svg>Write to us</a
+            >
+            <button class="btn btn-ghost" type="button" id="copy" aria-live="polite">
+              <svg class="i"><use href="#i-copy" /></svg><span>Copy address</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="channel insta">
+          <div class="badge"><svg class="i"><use href="#i-insta" /></svg></div>
+          <div class="label">Instagram</div>
+          <div class="handle">@split__gang</div>
+          <p class="note">Quick questions in DMs, plus updates and new features.</p>
+          <div class="actions">
+            <a class="btn btn-ghost" href="https://www.instagram.com/split__gang/" target="_blank" rel="noopener"
+              ><svg class="i"><use href="#i-insta" /></svg>Open Instagram</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <h2 id="topics">What can we help with?</h2>
+      <p class="sub">Pick a topic and your email app opens with the subject filled in.</p>
+      <div class="topics">
+        <a class="topic" href="mailto:contact@theashish.in?subject=Split%20Gang%3A%20help%20using%20the%20app">
+          <div class="ico"><svg class="i"><use href="#i-help" /></svg></div>
+          <div><strong>Help using the app</strong><span>Groups, splits, settling up or UPI payments.</span></div>
+          <svg class="i go"><use href="#i-arrow" /></svg>
+        </a>
+        <a
+          class="topic"
+          href="mailto:contact@theashish.in?subject=Split%20Gang%3A%20bug%20report&amp;body=What%20happened%3A%0A%0AWhat%20I%20expected%3A%0A%0ASteps%20to%20make%20it%20happen%20again%3A%0A1.%20%0A2.%20%0A%0APhone%20model%20and%20Android%20version%20(or%20browser)%3A%0A"
+        >
+          <div class="ico"><svg class="i"><use href="#i-bug" /></svg></div>
+          <div><strong>Report a bug</strong><span>Something broken or not adding up? A screenshot helps a lot.</span></div>
+          <svg class="i go"><use href="#i-arrow" /></svg>
+        </a>
+        <a class="topic" href="mailto:contact@theashish.in?subject=Split%20Gang%3A%20feature%20idea">
+          <div class="ico"><svg class="i"><use href="#i-idea" /></svg></div>
+          <div><strong>Suggest a feature</strong><span>Tell us what would make Split Gang better for your gang.</span></div>
+          <svg class="i go"><use href="#i-arrow" /></svg>
+        </a>
+        <a class="topic" href="mailto:contact@theashish.in?subject=Split%20Gang%3A%20sign-in%20or%20account%20problem">
+          <div class="ico"><svg class="i"><use href="#i-lock" /></svg></div>
+          <div><strong>Sign-in or account problem</strong><span>Write from the email address you signed up with.</span></div>
+          <svg class="i go"><use href="#i-arrow" /></svg>
+        </a>
+        <a class="topic" href="mailto:contact@theashish.in?subject=Split%20Gang%20account%20deletion">
+          <div class="ico"><svg class="i"><use href="#i-trash" /></svg></div>
+          <div><strong>Delete my account</strong><span>Can’t sign in to delete it yourself? We’ll do it for you.</span></div>
+          <svg class="i go"><use href="#i-arrow" /></svg>
+        </a>
+        <a class="topic" href="mailto:contact@theashish.in?subject=Split%20Gang%3A%20privacy%20request">
+          <div class="ico"><svg class="i"><use href="#i-shield" /></svg></div>
+          <div><strong>Privacy request</strong><span>Access, correct or erase your personal data.</span></div>
+          <svg class="i go"><use href="#i-arrow" /></svg>
+        </a>
+        <a class="topic" href="mailto:contact@theashish.in?subject=Split%20Gang%3A%20complaint%20or%20report">
+          <div class="ico"><svg class="i"><use href="#i-flag" /></svg></div>
+          <div><strong>Complaint or report abuse</strong><span>Report misuse, spam or content that breaks our terms.</span></div>
+          <svg class="i go"><use href="#i-arrow" /></svg>
+        </a>
+        <a class="topic" href="mailto:contact@theashish.in?subject=Split%20Gang%3A%20partnership%20or%20press">
+          <div class="ico"><svg class="i"><use href="#i-brief" /></svg></div>
+          <div><strong>Partnerships and press</strong><span>Colleges, travel groups, creators and media.</span></div>
+          <svg class="i go"><use href="#i-arrow" /></svg>
+        </a>
+      </div>
+
+      <h2 id="reply">When you’ll hear back</h2>
+      <p class="sub">Split Gang is a small team, so thanks for your patience.</p>
+      <div class="times">
+        <div class="time"><b>24 hours</b><span>to acknowledge your email</span></div>
+        <div class="time"><b>15 days</b><span>to resolve complaints</span></div>
+        <div class="time"><b>30 days</b><span>for privacy and account deletion requests</span></div>
+      </div>
+
+      <h2 id="before">Before you write</h2>
+      <p class="sub">You might find the answer faster here.</p>
+      <ul class="tips">
+        <li>
+          <svg class="i"><use href="#i-check" /></svg>
+          <span>Common questions are answered in the <a href="./#faq">FAQ</a>.</span>
+        </li>
+        <li>
+          <svg class="i"><use href="#i-check" /></svg>
+          <span>Forgot your password? Tap <strong>Forgot password</strong> on the sign-in screen to get a reset link.</span>
+        </li>
+        <li>
+          <svg class="i"><use href="#i-check" /></svg>
+          <span>To delete your account, go to <strong>Account → Delete account</strong> in the app. See <a href="privacy.html#delete">what gets deleted</a>.</span>
+        </li>
+        <li>
+          <svg class="i"><use href="#i-check" /></svg>
+          <span>Reporting a bug? Tell us your phone model and Android version (or browser), what you tapped, and attach a screenshot.</span>
+        </li>
+      </ul>
+
+      <div class="safety">
+        <svg class="i"><use href="#i-alert" /></svg>
+        <p>
+          <strong>Stay safe.</strong> Never send us your password, UPI PIN or OTP. We will never ask for them. Split Gang
+          does not hold or move money, so for a failed or wrong UPI payment, contact your UPI app or bank.
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="./"><img src="logo.svg" alt="" width="28" height="28" /><span>Split Gang</span></a>
+        <nav aria-label="Footer">
+          <a href="./">Home</a>
+          <a href="./#faq">FAQ</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+        <div>Made in India · © 2026 Split Gang</div>
+      </div>
+    </footer>
+
+    <script>
+      // "Copy address": falls back to selecting the address when the clipboard is not available.
+      const copyBtn = document.getElementById('copy');
+      const email = document.getElementById('email');
+      const label = copyBtn.querySelector('span');
+      const icon = copyBtn.querySelector('use');
+      let timer;
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(email.textContent.trim());
+          label.textContent = 'Copied';
+          icon.setAttribute('href', '#i-check');
+          copyBtn.classList.add('copied');
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents(email);
+          const sel = getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+          label.textContent = 'Selected, now copy it';
+        }
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          label.textContent = 'Copy address';
+          icon.setAttribute('href', '#i-copy');
+          copyBtn.classList.remove('copied');
+        }, 2200);
+      });
+    </script>
+  </body>
+</html>
